@@ -3,8 +3,9 @@
 *   set window width to banner width to calibrate line length to 80 characters*;
 *******************************************************************************;
 
-* This file prepares the dataset described below for analysis answering various 
-research questions 
+* 
+This file prepares the dataset described below for analysis answering various 
+research questions. 
 
 Dataset Name: Bank Marketing 
 
