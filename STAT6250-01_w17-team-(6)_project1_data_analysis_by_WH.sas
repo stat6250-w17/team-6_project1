@@ -16,42 +16,64 @@ See included file for dataset properties
 ;
 
 * environmental setup;
+%let dataPrepFileName = STAT6250-01_w17-team-6_project1_data_preparation.sas;
+%let sasUEFilePrefix = team-6_project1;
 
-* set relative file import path to current directory (using standard SAS trick;
-X "cd ""%substr(%sysget(SAS_EXECFILEPATH),1,%eval(%length(%sysget(SAS_EXECFILEPATH))-%length(%sysget(SAS_EXECFILENAME))))""";
+* load external file that generates analytic dataset bank_data_analytic_file
+using a system path dependent on the host operating system, after setting the
+relative file import path to the current directory, if using Windows;
+%macro setup;
+%if
+        &SYSSCP. = WIN
+%then
+        %do;
+	        X "cd ""%substr(%sysget(SAS_EXECFILEPATH),1,%eval(%length(%sysget(SAS_EXECFILEPATH))-%length(%sysget(SAS_EXECFILENAME))))""";			
+		%include ".\&dataPrepFileName.";
+	%end;
+%else
+        %do;
+	        %include "~/&sasUEFilePrefix./&dataPrepFileName.";
+	%end;
+%mend;
+%setup
 
-* load external file that generates analytic dataset CAASP1516_analytic_file;
-%include '.\STAT6250-01_w17-team-(6)_project1_data_preparation.sas';
 
 *
-Research Question: How effective were current marketing campaigns based on phone calls? 
+Research Question: How effective were current marketing campaigns based on phone
+calls? 
 
-Rationale: Assessing the effectiveness of current marketing campaigns with phone calls can assist the bank in decisions to stay with phone calls or not.
+Rationale: Assessing the effectiveness of current marketing campaigns with phone
+calls can assist the bank in decisions to stay with phone calls or not.
 
-Methodology: Use PROC means to find average of variable "campaign". Use PROC freq to find % of variable "y" with respect to variable "campaign".
+Methodology: Use PROC means to find average of variable "campaign". Use PROC 
+freq to find % of variable "y" with respect to variable "campaign".
 
 Note: Do not include previous marketing campaign information.
 ;
 
 /* Obtain the mean variable of "campaign" */
 
-proc means data = bank_data;
+proc means mean noprint data=bank_data_analytic_file;
                var campaign;
+	           output out=bank_data_analytic_file_temp;
 run;
 
-/* Display the percentages of variable "y" (yes and no) with respect to variable "campaign" */
+/* Display the percentages of variable "y" (yes and no) with respect to variable
+"campaign" */
 
-proc freq data = bank_data;
+proc freq data = bank_data_analytic_file_temp;
               tables y*campaign;
-	          format y yfmt.;
 run;
 
 *
-Research Question: In comparison, which marketing campaign was more successful: previous or current? 
+Research Question: In comparison, which marketing campaign was more successful: 
+previous or current? 
 
 Rationale: This would help the bank to know if a better strategy is needed.
 
-Methodology: Use PROC means to find average of phone calls for both "previous" and "campaign" variables . Use PROC freq to find the % of both "previous" and "campaign" variables with respect to "y" variable.
+Methodology: Use PROC means to find average of phone calls for both "previous" 
+and "campaign" variables . Use PROC freq to find the % of both "previous" and 
+"campaign" variables with respect to "y" variable.
 
 Note: Three variables should be analyzed: previous, campaign, and y. 
 ;
@@ -66,15 +88,17 @@ run;
 
 proc freq data = bank_data;
               tables y*previous*campaign;
-	          format y yfmt;
 run;
 
 *
-Research Question: In reference to bank clients job occupation, which job occupation of clients was the most to subscribe a term deposit? 
+Research Question: In reference to bank clients job occupation, which job 
+occupation of clients was the most to subscribe a term deposit? 
 
-Rationale: This would help the bank with a target market to consider for future marketing campaigns.
+Rationale: This would help the bank with a target market to consider for 
+future marketing campaigns.
 
-Methodology: Use PROC sort to organize data to "job" variable. Use PROC print to show group of job occupations with the sum of only subscribers.
+Methodology: Use PROC sort to organize data to "job" variable. Use PROC print 
+to show group of job occupations with the sum of only subscribers.
 
 Note: Important variables that should be analyzed: job and poutcome.
 ;
