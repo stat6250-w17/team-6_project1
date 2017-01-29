@@ -109,7 +109,8 @@ proc sort data = bank_data out = bank_data;
               by descending job;
 run;
 
-/* Show "job" variable by groups of same occupation in different tables with the sum of only subscribers */
+/* Show "job" variable by groups of same occupation in different tables with 
+the sum of only subscribers */
 
 proc print data = bank_data;
                by job;
