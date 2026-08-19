@@ -1,0 +1,36 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT agefmt defined (9 ranges).
+NOTE: FORMAT $yfmt defined (2 ranges).
+NOTE: FORMAT durfmt defined (11 ranges).
+NOTE: FORMAT pdfmt defined (11 ranges).
+NOTE: DATA bank_data
+
+NOTE: Processing inline DATALINES (34 lines)
+
+NOTE: Read 34 rows from DATALINES.
+NOTE: Wrote bank_data (34 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bank_data_analytic_file
+
+
+NOTE: Read 34 rows from bank_data.
+NOTE: Wrote bank_data_analytic_file (34 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 1: Does the number of campaign calls affect if they obtain a subscription?.
+NOTE: Option TITLE2 changed to Rationale: There may be a number of phone calls necessary for effective marketing..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question 2: Is there a relationship between duration of phone call and subscription?.
+NOTE: Option TITLE2 changed to Rationale: If the duration of the phone call affects the likelihood of successful marketing, phone calls can be tailored for success..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question 3: Does the amount of time between being contacted by campaings (pdays) affect the rate of subscription?.
+NOTE: Option TITLE2 changed to Rationale: This can allow for a standard to be set for the amount of days that should elapse before contacting a client..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,60 @@
+              Research Question 1: Does the number of campaign calls affect if they obtain a subscription?
+                   Rationale: There may be a number of phone calls necessary for effective marketing.
+
+                                                   The FREQ Procedure
+
+Table of Campaign by Y
+
+Campaign    Y    Frequency    Percent
+-----------------------------
+1           0           21     61.76
+1           1            8     23.53
+2           0            2      5.88
+2           1            2      5.88
+3           1            1      2.94
+
+Total Frequency = 34
+
+             Research Question 2: Is there a relationship between duration of phone call and subscription?
+Rationale: If the duration of the phone call affects the likelihood of successful marketing, phone calls can be tailored for success.
+
+                                                   The FREQ Procedure
+
+Table of Duration by Y
+
+Duration          Y    Frequency    Percent
+-----------------------------------
+< 1 minute        0            1      2.94
+1 - 2 minutes     0            5     14.71
+2 - 3 minutes     0            6     17.65
+3 - 4 minutes     0            4     11.76
+4 - 5 minutes     0            3      8.82
+5 - 6 minutes     0            2      5.88
+6 - 7 minutes     0            1      2.94
+7 - 8 minutes     0            1      2.94
+7 - 8 minutes     1            1      2.94
+9 - 10 minutes    1            1      2.94
+> 10 minutes      1            9     26.47
+
+Total Frequency = 34
+
+Research Question 3: Does the amount of time between being contacted by campaings (pdays) affect the rate of subscription?
+Rationale: This can allow for a standard to be set for the amount of days that should elapse before contacting a client.
+
+                                                   The FREQ Procedure
+
+Table of Pdays by Y
+
+Pdays                       Y    Frequency    Percent
+---------------------------------------------
+1 day                       0            1      2.94
+3 days                      0            1      2.94
+4 days                      0            3      8.82
+5 days                      0            1      2.94
+5 days                      1            1      2.94
+6 days                      0            1      2.94
+Not previously contacted    0           16     47.06
+Not previously contacted    1           10     29.41
+
+Total Frequency = 34
+

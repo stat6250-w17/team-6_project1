@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T03:28:03Z",
+  "_captured_run_id": "r_289d10e5f8c449069e66e6d481f16d14",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote bank_data_analytic_file (34 rows, 13 columns).",
+    "NOTE: Output dataset by_age has 8 observations and 4 variables.",
+    "NOTE: PROC LOGISTIC data=bank_data_analytic_file",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

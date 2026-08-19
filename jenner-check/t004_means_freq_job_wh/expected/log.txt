@@ -1,0 +1,40 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT agefmt defined (9 ranges).
+NOTE: FORMAT $yfmt defined (2 ranges).
+NOTE: FORMAT durfmt defined (11 ranges).
+NOTE: FORMAT pdfmt defined (11 ranges).
+NOTE: DATA bank_data
+
+NOTE: Processing inline DATALINES (34 lines)
+
+NOTE: Read 34 rows from DATALINES.
+NOTE: Wrote bank_data (34 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bank_data_analytic_file
+
+
+NOTE: Read 34 rows from bank_data.
+NOTE: Wrote bank_data_analytic_file (34 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: How effective were overall marketing campaigns based on phone calls?.
+NOTE: Option TITLE2 changed to Rationale: Assessing the effectiveness of overall marketing campaigns with phone calls can assist the bank in decisions to stay with phone calls or not..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: With the previous campaign, was the campaign successful?.
+NOTE: Option TITLE2 changed to Rationale: This would help the bank to know if a better strategy is needed..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: In reference to bank clients job occupation, which job occupation of clients was the most to subscribe a term deposit?.
+NOTE: Option TITLE2 changed to Rationale: This would help the bank with a target market to consider for future marketing campaigns..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

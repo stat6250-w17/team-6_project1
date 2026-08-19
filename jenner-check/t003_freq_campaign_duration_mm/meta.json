@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_freq_campaign_duration_mm",
+  "source_file": "STAT6250-01_w17-team-6_project1_data_analysis_by_MM.sas",
+  "source_blob_sha": "03c9f24d2251f4dadb1ef260865530919c0ba300",
+  "source_commit": "93754d9cc98261ed50f1861fdf70e7157041f6eb",
+  "notes": "MM's three PROC FREQ research questions unchanged (campaign*y, duration*y with durfmt., pdays*y with pdfmt.). Upstream %includes the team's data-preparation file to build bank_data_analytic_file over the wire; this bundle inlines the same PROC FORMAT block and analytic DATA step ahead of MM's code, fed by the same 34-row real UCI Bank Marketing excerpt as t001/t002. Data provenance: real-confirmed-public (UCI ML Repository)."
+}

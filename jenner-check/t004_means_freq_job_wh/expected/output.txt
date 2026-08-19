@@ -1,0 +1,92 @@
+                Research Question: How effective were overall marketing campaigns based on phone calls?
+Rationale: Assessing the effectiveness of overall marketing campaigns with phone calls can assist the bank in decisions to stay with phone calls or not.
+
+                                                  The MEANS Procedure
+
+ Variable        N           Mean        Std Dev        Minimum        Maximum
+ -----------------------------------------------------------------------------
+ Campaign       34      1.1764706      0.4586270      1.0000000      3.0000000
+ -----------------------------------------------------------------------------
+
+                                                Current Campaign Status
+
+                                                   The FREQ Procedure
+
+Table of Subscription Status by Campaign
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+Subscription Status |         1 |         2 |         3 |      Total
+--------------------+-----------+-----------+-----------+-----------
+no                  |        21 |         2 |         0 |         23
+                    |     61.76 |      5.88 |      0.00 |      67.65
+                    |     91.30 |      8.70 |      0.00 |     100.00
+                    |     72.41 |     50.00 |      0.00 |      67.65
+--------------------+-----------+-----------+-----------+-----------
+yes                 |         8 |         2 |         1 |         11
+                    |     23.53 |      5.88 |      2.94 |      32.35
+                    |     72.73 |     18.18 |      9.09 |     100.00
+                    |     27.59 |     50.00 |    100.00 |      32.35
+--------------------+-----------+-----------+-----------+-----------
+Total               |        29 |         4 |         1 |         34
+
+                      Research Question: With the previous campaign, was the campaign successful?
+                      Rationale: This would help the bank to know if a better strategy is needed.
+
+                                                  The MEANS Procedure
+
+ Variable        N           Mean        Std Dev        Minimum        Maximum
+ -----------------------------------------------------------------------------
+ Previous       34      0.2352941      0.4305615      0.0000000      1.0000000
+ -----------------------------------------------------------------------------
+
+                      Research Question: With the previous campaign, was the campaign successful?
+                      Rationale: This would help the bank to know if a better strategy is needed.
+
+                                                   The FREQ Procedure
+
+Table of Y by Previous
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+Y   |         0 |         1 |      Total
+----+-----------+-----------+-----------
+no  |        16 |         7 |         23
+    |     47.06 |     20.59 |      67.65
+    |     69.57 |     30.43 |     100.00
+    |     61.54 |     87.50 |      67.65
+----+-----------+-----------+-----------
+yes |        10 |         1 |         11
+    |     29.41 |      2.94 |      32.35
+    |     90.91 |      9.09 |     100.00
+    |     38.46 |     12.50 |      32.35
+----+-----------+-----------+-----------
+Total |        26 |         8 |         34
+
+Research Question: In reference to bank clients job occupation, which job occupation of clients was the most to subscribe a term deposit?
+          Rationale: This would help the bank with a target market to consider for future marketing campaigns.
+
+                                                   The FREQ Procedure
+
+Table of Y by Job
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+Y   | blue-collar |entrepreneur |   housemaid |    services |  technician |     unknown |        Total
+----+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+yes |           4 |           1 |           1 |           1 |           3 |           1 |           11
+    |       36.36 |        9.09 |        9.09 |        9.09 |       27.27 |        9.09 |       100.00
+    |       36.36 |        9.09 |        9.09 |        9.09 |       27.27 |        9.09 |       100.00
+    |      100.00 |      100.00 |      100.00 |      100.00 |      100.00 |      100.00 |       100.00
+----+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Total |           4 |           1 |           1 |           1 |           3 |           1 |           11
+

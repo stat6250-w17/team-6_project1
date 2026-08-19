@@ -1,0 +1,244 @@
+                                              Subscription Status by Loans
+
+                                                   The FREQ Procedure
+
+Controlling for Subscription Status=no
+
+Table of Housing by Personal
+
+Housing |        no |       yes |      Total
+--------+-----------+-----------+-----------
+no      |        11 |         1 |         12
+        |     47.83 |      4.35 |      52.17
+--------+-----------+-----------+-----------
+yes     |         8 |         3 |         11
+        |     34.78 |     13.04 |      47.83
+--------+-----------+-----------+-----------
+Total   |        19 |         4 |         23
+
+
+Controlling for Subscription Status=yes
+
+Table of Housing by Personal
+
+Housing |        no |       yes |      Total
+--------+-----------+-----------+-----------
+no      |         3 |         0 |          3
+        |     27.27 |      0.00 |      27.27
+--------+-----------+-----------+-----------
+yes     |         6 |         2 |          8
+        |     54.55 |     18.18 |      72.73
+--------+-----------+-----------+-----------
+Total   |         9 |         2 |         11
+
+                       Research Question: Which age group of clients have maximum subscriptions?
+              Rationale:  This will help the bank identify the target age group for maximum subscriptions.
+
+                                                   The FREQ Procedure
+
+Table of Y by Age
+
+Y      Age        Frequency    Percent
+------------------------------
+yes    25 - 30            1      9.09
+yes    30 - 35            1      9.09
+yes    35 - 40            1      9.09
+yes    40 - 45            5     45.45
+yes    45 - 50            3     27.27
+
+Total Frequency = 11
+
+Research Question: What factors(job, age, education, marital status,credit default, housing loan, personal loan) pertaining to clients should are important to achieve maximum subscriptions?
+     Rationale:  A right mix of relevant features will help the bank expand their their target group of customers.
+
+                The LOGISTIC Procedure                 
+                   Model Information                   
+
+Data Set                   WORK.BANK_DATA_ANALYTIC_FILE
+Response Variable          Y                           
+Number of Response Levels  2                           
+Model                      binary logit                
+Optimization Technique     Fisher's scoring            
+
+Number of Observations Read        34
+Number of Observations Used        34
+
+            Response Profile            
+      Probability modeled is Y='1'      
+
+Ordered Value  Y         Total Frequency
+-------------  --------  ---------------
+            1  0                      23
+            2  1                      11
+
+                                                                                                            Class Level Information                                                                                                             
+
+                                                                                                                                Design Variables
+Class      Value                                                                                                                                                                                                                                
+---------  -------------------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+Age        24                          1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           25                          0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           28                          0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           31                          0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           32                          0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           36                          0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           37                          0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+           39                          0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0         0
+           40                          0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0         0
+           41                          0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0         0
+           42                          0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0         0
+           44                          0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0         0
+           45                          0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0         0
+           46                          0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0         0
+           48                          0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0         0
+           49                          0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0         0
+           50                          0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0         0
+           51                          0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0         0
+           54                          0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0         0
+           56                          0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1         0
+           57                          0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         1
+           59                          0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0         0
+Job        admin.                      1         0         0         0         0         0         0         0         0                                                                                                                        
+           blue-collar                 0         1         0         0         0         0         0         0         0                                                                                                                        
+           entrepreneur                0         0         1         0         0         0         0         0         0                                                                                                                        
+           housemaid                   0         0         0         1         0         0         0         0         0                                                                                                                        
+           management                  0         0         0         0         1         0         0         0         0                                                                                                                        
+           retired                     0         0         0         0         0         1         0         0         0                                                                                                                        
+           self-employed               0         0         0         0         0         0         1         0         0                                                                                                                        
+           services                    0         0         0         0         0         0         0         1         0                                                                                                                        
+           technician                  0         0         0         0         0         0         0         0         1                                                                                                                        
+           unknown                     0         0         0         0         0         0         0         0         0                                                                                                                        
+Marital    divorced                    1         0                                                                                                                                                                                              
+           married                     0         1                                                                                                                                                                                              
+           single                      0         0                                                                                                                                                                                              
+Education  basic.4y                    1         0         0         0         0         0                                                                                                                                                      
+           basic.6y                    0         1         0         0         0         0                                                                                                                                                      
+           basic.9y                    0         0         1         0         0         0                                                                                                                                                      
+           high.school                 0         0         0         1         0         0                                                                                                                                                      
+           professional.course         0         0         0         0         1         0                                                                                                                                                      
+           university.degree           0         0         0         0         0         1                                                                                                                                                      
+           unknown                     0         0         0         0         0         0                                                                                                                                                      
+Default    no                          1                                                                                                                                                                                                        
+           unknown                     0                                                                                                                                                                                                        
+Housing    no                          1                                                                                                                                                                                                        
+           yes                         0                                                                                                                                                                                                        
+Loan       no                          1                                                                                                                                                                                                        
+           yes                         0                                                                                                                                                                                                        
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC         774.776
+-2 Log L    690.776
+SC          838.883
+
+                                                           Analysis of Maximum Likelihood Estimates                                                            
+
+Parameter                             DF                                 Estimate       Standard Error                              Wald Chi-Square  Pr > ChiSq
+---------  -------------------  --------  ---------------------------------------  -------------------  -------------------------------------------  ----------
+Intercept                              1       -5748066880919277389295386624.0000                    .                                       0.0000      1.0000
+Age        24                          1      -41121970217827171287653416960.0000                    .                                       0.0000      1.0000
+Age        25                          1       -7664090437272382836123369472.0000   2534041621875.6523         9147317505250731842380641599488.0000      <.0001
+Age        28                          1        5748066880916911240272412672.0000                    .                                       0.0000      1.0000
+Age        31                          1      -33457879780567605458575032320.0000                    .                                       0.0000      1.0000
+Age        32                          1      -33514306006096453896505393152.0000                    .                                       0.0000      1.0000
+Age        36                          1  -372666591455155845294762898751488.0000                    .                                       0.0000      1.0000
+Age        37                          1         -56426225550336262391463936.0000                    .                                       0.0000      1.0000
+Age        39                          1       24385975026057876167075037184.0000   3880820910957.3960        39485082153175380951906828419072.0000      <.0001
+Age        40                          1      -13908751676663951310870020096.0000                    .                                       0.0000      1.0000
+Age        41                          1      -33514306006092816712040710144.0000                    .                                       0.0000      1.0000
+Age        42                          1      -33514306006098037193249390592.0000                    .                                       0.0000      1.0000
+Age        44                          1         -56426225540781849943474176.0000                    .                                       0.0000      1.0000
+Age        45                          1      -33514306006117986732223758336.0000                    .                                       0.0000      1.0000
+Age        46                          1      -47423057682772354699746082816.0000                    .                                       0.0000      1.0000
+Age        48                          1    -7855985501740403495823881535488.0000   8706988447582.3789    814076859863720393758167051859394560.0000      <.0001
+Age        49                          1      -33514306006102241725714006016.0000                    .                                       0.0000      1.0000
+Age        50                          1      -33514306006104150477899825152.0000                    .                                       0.0000      1.0000
+Age        51                          1         -56426225549626218398089216.0000                    .                                       0.0000      1.0000
+Age        54                          1    79319480644073003743031819501568.0000  20747803132326.6719  14615560899795228281135983660875382784.0000      <.0001
+Age        56                          1         -56426225547882745143754752.0000                    .                                       0.0000      1.0000
+Age        57                          1         -56426225543373089612496896.0000                    .                                       0.0000      1.0000
+Job        admin.                      1       13355731092650887583885164544.0000                    .                                       0.0000      1.0000
+Job        blue-collar                 1       46870037098752583951831793664.0000                    .                                       0.0000      1.0000
+Job        entrepreneur                1       46813610873211302236414541824.0000                    .                                       0.0000      1.0000
+Job        housemaid                   1      -11030243933398375009097875456.0000   3819446844786.3979         8340062269686288071940812832768.0000      <.0001
+Job        management                  1     7869284806607494418790770278400.0000   8762004340233.1670    806609995327852553641256492367609856.0000      <.0001
+Job        retired                     1   -79306124912980878078958383398912.0000  21816330819696.0703  13214478793604890982092009408978485248.0000      <.0001
+Job        self-employed               1   372672283095819101647491559325696.0000                    .                                       0.0000      1.0000
+Job        services                    1       46870037098772155258806206464.0000                    .                                       0.0000      1.0000
+Job        technician                  1       46870037098753850589226991616.0000                    .                                       0.0000      1.0000
+Marital    divorced                    1      -32050065463313228667595784192.0000   1471456089595.3547       474420261475775727228054050701312.0000      <.0001
+Marital    married                     1       -7607664211724432582683656192.0000                    .                                       0.0000      1.0000
+Education  basic.4y                    1       24442401251590977515981635584.0000   2950996371597.7642        68604149956930254541560869814272.0000      <.0001
+Education  basic.6y                    1       13908751676659520279010082816.0000                    .                                       0.0000      1.0000
+Education  basic.9y                    1                  -13826449945372748.0000                    .                                       0.0000      1.0000
+Education  high.school                 1      -33457879780587119590944800768.0000                    .                                       0.0000      1.0000
+Education  professional.course         1                  -11379370705983296.0000                    .                                       0.0000      1.0000
+Education  university.degree           1          56426225543323414020751360.0000                    .                                       0.0000      1.0000
+Default    no                          1                      20018306742190.5000                    .                                       0.0000      1.0000
+Housing    no                          1                     -10310352510052.0801                    .                                       0.0000      1.0000
+Loan       no                          1                    -333184686934207.9375    775701653277.8024                                  184493.3141      <.0001
+
+                                Odds Ratio Estimates                                
+
+                                                          95% Wald Confidence Limits
+Effect                                    Point Estimate                            
+----------------------------------------  --------------  ------------  ------------
+Age 24 vs 59                                      <0.001             .             .
+Age 25 vs 59                                      <0.001        <0.001        <0.001
+Age 28 vs 59                                           .             .             .
+Age 31 vs 59                                      <0.001             .             .
+Age 32 vs 59                                      <0.001             .             .
+Age 36 vs 59                                      <0.001             .             .
+Age 37 vs 59                                      <0.001             .             .
+Age 39 vs 59                                           .             .             .
+Age 40 vs 59                                      <0.001             .             .
+Age 41 vs 59                                      <0.001             .             .
+Age 42 vs 59                                      <0.001             .             .
+Age 44 vs 59                                      <0.001             .             .
+Age 45 vs 59                                      <0.001             .             .
+Age 46 vs 59                                      <0.001             .             .
+Age 48 vs 59                                      <0.001        <0.001        <0.001
+Age 49 vs 59                                      <0.001             .             .
+Age 50 vs 59                                      <0.001             .             .
+Age 51 vs 59                                      <0.001             .             .
+Age 54 vs 59                                           .             .             .
+Age 56 vs 59                                      <0.001             .             .
+Age 57 vs 59                                      <0.001             .             .
+Job admin. vs unknown                                  .             .             .
+Job blue-collar vs unknown                             .             .             .
+Job entrepreneur vs unknown                            .             .             .
+Job housemaid vs unknown                          <0.001        <0.001        <0.001
+Job management vs unknown                              .             .             .
+Job retired vs unknown                            <0.001        <0.001        <0.001
+Job self-employed vs unknown                           .             .             .
+Job services vs unknown                                .             .             .
+Job technician vs unknown                              .             .             .
+Marital divorced vs single                        <0.001        <0.001        <0.001
+Marital married vs single                         <0.001             .             .
+Education basic.4y vs unknown                          .             .             .
+Education basic.6y vs unknown                          .             .             .
+Education basic.9y vs unknown                     <0.001             .             .
+Education high.school vs unknown                  <0.001             .             .
+Education professional.course vs unknown          <0.001             .             .
+Education university.degree vs unknown                 .             .             .
+Default no vs unknown                                  .             .             .
+Housing no vs yes                                 <0.001             .             .
+Loan no vs yes                                    <0.001        <0.001        <0.001
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      30.8  Somers' D     0.111
+Percent Discordant      19.8  Gamma         0.219
+Percent Tied            49.4  Tau-a         0.050
+Pairs                    253  c             0.555
+
