@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_means_freq_job_wh",
+  "source_file": "STAT6250-01_w17-team-6_project1_data_analysis_by_WH.sas",
+  "source_blob_sha": "e330396a063465b0da9272c467c4670cf9dddf15",
+  "source_commit": "93754d9cc98261ed50f1861fdf70e7157041f6eb",
+  "notes": "WH's three research questions unchanged (PROC MEANS on campaign + PROC FREQ y*campaign; PROC MEANS on previous + PROC FREQ y*previous; PROC FREQ y*job filtered to y=yes). Upstream %includes the team's data-preparation file to build bank_data_analytic_file over the wire; this bundle inlines the same PROC FORMAT block and analytic DATA step ahead of WH's code, fed by the same 34-row real UCI Bank Marketing excerpt as t001-t003. Data provenance: real-confirmed-public (UCI ML Repository)."
+}

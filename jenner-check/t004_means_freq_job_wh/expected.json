@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T03:28:03Z",
+  "_captured_run_id": "r_5c11f9b8cc3848fabfa332f3b0f737c3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote bank_data_analytic_file (34 rows, 13 columns).",
+    "NOTE: Option TITLE changed to Research Question: How effective were overall marketing campaigns based on phone calls?.",
+    "NOTE: Option TITLE changed to Research Question: With the previous campaign, was the campaign successful?.",
+    "NOTE: Option TITLE changed to Research Question: In reference to bank clients job occupation, which job occupation of clients was the most to subscribe a term deposit?."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

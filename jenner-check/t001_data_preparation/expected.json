@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T03:28:03Z",
+  "_captured_run_id": "r_b65f9fe5920e4333a299be4d9cf85c3a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT agefmt defined (9 ranges).",
+    "NOTE: FORMAT $yfmt defined (2 ranges).",
+    "NOTE: Wrote bank_data (34 rows, 21 columns).",
+    "NOTE: Wrote bank_data_analytic_file (34 rows, 13 columns).",
+    "NOTE: PROC PRINT completed: 15 observations printed, 13 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

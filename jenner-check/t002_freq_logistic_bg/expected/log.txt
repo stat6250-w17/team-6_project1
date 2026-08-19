@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT agefmt defined (9 ranges).
+NOTE: FORMAT $yfmt defined (2 ranges).
+NOTE: FORMAT durfmt defined (11 ranges).
+NOTE: FORMAT pdfmt defined (11 ranges).
+NOTE: DATA bank_data
+
+NOTE: Processing inline DATALINES (34 lines)
+
+NOTE: Read 34 rows from DATALINES.
+NOTE: Wrote bank_data (34 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bank_data_analytic_file
+
+
+NOTE: Read 34 rows from bank_data.
+NOTE: Wrote bank_data_analytic_file (34 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What percentage of clients with housing and personal loans applyfor a subscription?.
+NOTE: Option TITLE2 changed to Rationale: This will help the bank understand whether a client with (or without) loans ia a lucrative target..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: Which age group of clients have maximum subscriptions?.
+NOTE: Option TITLE2 changed to Rationale:  This will help the bank identify the target age group for maximum subscriptions..
+NOTE: PROC FREQ
+NOTE: Output dataset by_age has 8 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: What factors(job, age, education, marital status,credit default, housing loan, personal loan) pertaining to clients should are important to achieve maximum subscriptions?.
+NOTE: Option TITLE2 changed to Rationale:  A right mix of relevant features will help the bank expand their their target group of customers..
+NOTE: PROC LOGISTIC data=bank_data_analytic_file
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json

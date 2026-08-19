@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT6250-01_w17-team-6_project1_data_preparation.sas",
+  "source_blob_sha": "f9a3cfdd40094df5d4aa47fa452bbbc705a6e20e",
+  "source_commit": "93754d9cc98261ed50f1861fdf70e7157041f6eb",
+  "notes": "Builds the team's bank_data_analytic_file: unchanged PROC FORMAT block (agefmt/$yfmt/durfmt/pdfmt) plus the analytic-dataset DATA step. Upstream pulls bank-additional-full.csv (UCI Bank Marketing Data Set, archive.ics.uci.edu/ml/machine-learning-databases/00222) over PROC HTTP from a GitHub raw URL; this bundle inlines a 34-row real excerpt of that same public dataset as DATALINES (real UCI rows, curated for outcome/loan diversity) so the run needs no network access, then adds a PROC PRINT + PROC CONTENTS to show the result. Data provenance: real-confirmed-public (UCI ML Repository, aggregate/de-identified bank marketing campaign records, no PII)."
+}

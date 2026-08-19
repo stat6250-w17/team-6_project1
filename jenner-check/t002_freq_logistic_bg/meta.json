@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_logistic_bg",
+  "source_file": "STAT6250-01_w17-team-6_project1_data_analysis_by_BG.sas",
+  "source_blob_sha": "a85fecfa31ace3ed6bdd042221f6a9629bec19de",
+  "source_commit": "93754d9cc98261ed50f1861fdf70e7157041f6eb",
+  "notes": "BG's three research questions unchanged (PROC FREQ 3-way housing*loan*y table, age-binned PROC FREQ with agefmt., and PROC LOGISTIC of y on age/job/marital/education/default/housing/loan). Upstream %includes the team's data-preparation file to build bank_data_analytic_file over the wire; this bundle inlines the same PROC FORMAT block and analytic DATA step ahead of BG's code, fed by the same 34-row real UCI Bank Marketing excerpt as t001. Data provenance: real-confirmed-public (UCI ML Repository)."
+}
